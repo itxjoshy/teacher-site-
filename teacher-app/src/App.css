@@ -1,0 +1,232 @@
+.wrapper {
+  background-color: white;
+  padding-top: 5.5rem;
+  min-height: 100vh;
+}
+.container {
+  width: 100%;
+  height: max-content;
+  margin-bottom: 1rem;
+}
+.hero {
+  padding-top: 5.2rem;
+  width: 100%;
+  background: url("./assets/bg-image.png") no-repeat center;
+  height: 35rem;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+}
+
+.hero-content {
+  max-width: 700px;
+  margin-bottom: 2rem;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+@media (max-width: 600px) {
+  .hero {
+    height: 25rem;
+    padding: 1rem;
+  }
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+  .hero p {
+    font-size: 1rem;
+  }
+}
+.searchBar {
+  position: absolute;
+  left: 50%;
+  bottom: -6%;
+  transform: translateX(-50%);
+  background: white;
+  margin: 0 auto;
+  margin-top: 4rem;
+  width: 80%;
+  text-align: center;
+  padding: 0.9rem 0.9rem 0.9rem 1.5rem;
+  border-radius: 50px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  display: grid;
+  grid-template-columns: 1fr auto;
+}
+.searchBar input {
+  width: 100%;
+  border: none;
+  outline: none;
+  font-size: 1.2rem;
+  padding: 0.5rem;
+  background-color: white;
+  color: #010101;
+  font-size: 1rem;
+}
+.searchBar input::placeholder {
+  color: #010101;
+  font-size: 1rem;
+  text-transform: capitalize;
+  color: #5b5b5b77;
+}
+.searchBar button {
+  background-color: #646cff;
+  color: white;
+  border: none;
+  padding: 0.7rem 1.2rem;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 20px;
+}
+.searchBar button:hover {
+  background-color: #535bf2;
+}
+.hero-container {
+  margin-bottom: 4rem;
+}
+
+.categories-container {
+  width: 100%;
+}
+.categories-section {
+  margin-top: 2rem;
+  padding: 2rem;
+}
+.categories-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+.categories-header h2 {
+  font-size: 2rem;
+  font-weight: 600;
+  margin: 0;
+}
+.see-all-btn {
+  background: #646cff;
+  color: #fff;
+  border: none;
+  padding: 0.7rem 1.5rem;
+  border-radius: 20px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.see-all-btn:hover {
+  background: #535bf2;
+}
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+}
+.category-card {
+  background: var(--color-accent);
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  padding: 2rem;
+  text-align: center;
+  font-size: 1.2rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: box-shadow 0.2s, transform 0.2s;
+  min-height: 180px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.about-section {
+  padding: 3rem 0;
+}
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+  width: 90%;
+}
+.about-image-wrapper {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.about-image {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 16px;
+  z-index: 1;
+}
+.about-decor {
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  background: #2f2f75;
+  border-radius: 50% 40% 60% 50% / 60% 50% 40% 50%;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 0;
+}
+.about-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+.about-label {
+  color: #ff6f61;
+  font-weight: 600;
+  letter-spacing: 1px;
+  font-size: 1.5rem;
+}
+.about-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin: 0;
+}
+.about-desc {
+  color: #444;
+  font-size: 1.1rem;
+}
+.about-features {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.2rem;
+  margin: 1.2rem 0;
+}
+.feature-card {
+  background: #f8f9fa;
+  border-radius: 8px;
+  padding: 1rem;
+}
+.about-btn {
+  background: #646cff;
+  color: #fff;
+  border: none;
+  padding: 1.5rem;
+  font-weight: 600;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  width: max-content;
+  margin-top: 1rem;
+  transition: background 0.2s;
+}
+.about-btn:hover {
+  background: #535bf2;
+}

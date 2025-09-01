@@ -1,0 +1,24 @@
+.course-bar {
+  display: grid;
+  align-items: center;
+  grid-template-columns: repeat(7, 1fr);
+  justify-content: center;
+  text-align: center;
+  color: rgb(0, 0, 0);
+  padding: 0.5rem 2rem;
+  max-width: 86rem;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.course-link {
+  color: #000000;
+  text-decoration: none;
+  padding: 2rem 1.2rem;
+  border-radius: 4px;
+  transition: background 0.2s;
+}
+
+.course-link:hover {
+  background: #1abc9c;
+}
