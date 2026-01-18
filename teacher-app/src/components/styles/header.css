@@ -20,3 +20,60 @@ header nav ul {
   display: flex;
   gap: 10px;
 }
+header nav ul li {
+  list-style: none;
+}
+header nav ul li a {
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  border-radius: 10px;
+  transition: background 0.2s;
+}
+header nav ul li a:hover {
+  background: #1abc9c;
+  color: white;
+}
+header .logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1abc9c;
+  text-decoration: none;
+}
+header .logo:hover {
+  text-decoration: none;
+  color: #16a085;
+}
+header .logo span {
+  color: black;
+}
+header .logo:hover span {
+  color: black;
+}
+header .menu-icon {
+  display: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+@media (max-width: 768px) {
+  .hdr-con {
+    padding: 1rem;
+  }
+  header nav ul {
+    display: none;
+    flex-direction: column;
+    background-color: white;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: 200px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  header nav ul.show {
+    display: flex;
+  }
+  header .menu-icon {
+    display: block;
+  }
+}

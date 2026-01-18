@@ -1,24 +1,25 @@
 import "./styles/header.css";
+import { Link } from "react-router-dom";
 
 const Header = () => {
   return (
     <header>
       <div className="hdr-con">
-        <div className="logo">Teacheroo</div>
+        <Link to={"/"}>
+          <div className="logo">Teacheroo</div>
+        </Link>
+
         <div className="navlinks">
           <nav>
             <ul>
               <li>
-                <a href="">link</a>
+                <a href="">contact us</a>
               </li>
               <li>
-                <a href="">link</a>
+                <Link to={"/teacher-reg"}>Become a Tutor</Link>
               </li>
               <li>
-                <a href="">link</a>
-              </li>
-              <li>
-                <a href="">link</a>
+                <Link to={"/auth"}>Login</Link>
               </li>
             </ul>
           </nav>
